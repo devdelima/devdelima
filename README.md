@@ -1,148 +1,97 @@
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Daniel%20de%20Lima&fontSize=42&fontColor=F7F5F0&fontAlignY=35" width="100%" alt="Daniel de Lima header banner" />
 
 # Daniel de Lima
 
-**Java Backend Developer | ADS Student at UNICAMP**
+Java & Spring Boot Backend Developer
+
+<sub>ADS · UNICAMP &nbsp;&nbsp;|&nbsp;&nbsp; Limeira, SP — Brazil</sub>
+
+<br />
+
+<img src="https://img.shields.io/badge/Open_to-Junior_Backend_Roles-E76F00?style=for-the-badge&labelColor=161B22" alt="Open to junior backend roles" />
 
 </div>
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=E76F00&width=600&height=35&lines=Backend+Java+%7C+Spring+Boot;Building+REST+APIs;ADS+%C2%B7+UNICAMP" alt="Typing animation" />
-</p>
+<br />
 
-I build REST APIs with Java and Spring Boot, focused on clean organization, security, and good documentation.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=E76F00&vCenter=true&width=600&height=32&lines=Backend+Java+%7C+Spring+Boot;Building+REST+APIs;ADS+%C2%B7+UNICAMP" alt="Backend Java | Spring Boot. Building REST APIs. ADS · UNICAMP." />
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=devdelima&label=PROFILE+VIEWS&color=E76F00&style=flat" alt="Profile views" />
-</p>
+> I build REST APIs with Java and Spring Boot, focused on clean organization, security, and good documentation.
 
----
+<br />
 
-## About Me
+## About
 
-I'm Daniel Rodrigo Vicente de Oliveira Lima, a Brazilian developer currently pursuing a degree in **Analysis and Systems Development (ADS) at UNICAMP**.
+- **Focus** — Backend development with Java and Spring Boot: layered REST APIs, DTOs, validation, and consistent error handling.
+- **Data** — PostgreSQL and relational modeling, with care for transactions, consistency, and concurrency problems like double-booking.
+- **Practice** — Clean code, clear separation of responsibilities, application security, Docker-based environments, and documentation that makes an API easy to use.
+- **Now** — Studying Analysis and Systems Development at UNICAMP and building my first three backend projects, aiming for a junior backend role.
 
-My primary focus is backend development with Java and Spring Boot, building reliable, maintainable, and well-structured applications.
+<br />
 
-- **Backend Development:** Focused on Java, Spring Boot, REST APIs, and backend architecture.
-- **Database Management:** Working with PostgreSQL, relational data modeling, and persistence.
-- **Software Engineering:** Interested in clean code, separation of responsibilities, application security, and maintainability.
-- **Currently Building:** Developing my first three backend projects to strengthen my practical experience and build a solid professional portfolio.
-
-My goal is to become a professional Backend Java Developer and contribute to real-world software engineering teams.
-
----
-
-## Tech Stack
+## Stack
 
 <div align="center">
 
-### Languages & Backend
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-
-### Database & Infrastructure
-
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-
-### Tools & Workflow
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<table>
+  <tr>
+    <th align="center">Languages & Backend</th>
+    <th align="center">Database & Infrastructure</th>
+    <th align="center">Tools & Workflow</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=E76F00" alt="Java" /><br />
+      <img src="https://img.shields.io/badge/Spring_Boot-161B22?style=for-the-badge&logo=springboot&logoColor=E76F00" alt="Spring Boot" /><br />
+      <img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=openapiinitiative&logoColor=E76F00" alt="REST APIs" /><br />
+      <img src="https://img.shields.io/badge/DTO-161B22?style=for-the-badge" alt="DTO" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=E76F00" alt="PostgreSQL" /><br />
+      <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=E76F00" alt="Docker" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=E76F00" alt="Git" /><br />
+      <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E76F00" alt="GitHub" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
----
+<br />
 
 ## Featured Projects
 
-My current focus is building three backend applications that demonstrate practical software engineering concepts, API development, data consistency, and reliability.
-
 | Project | What it does | Stack | Links |
-|---|---|---|---|
-| **Inventory API** | Stock management API focused on inventory consistency, preventing double-booking, and maintaining accurate stock availability. | Java, Spring Boot, PostgreSQL, Docker | [Repository](REPLACE_WITH_INVENTORY_REPOSITORY_URL) · [Live API](REPLACE_WITH_INVENTORY_API_URL) |
-| **Appointment Booking API** | Appointment scheduling API with available time slots, booking validation, and protection against double-booking. | Java, Spring Boot, PostgreSQL, Docker | [Repository](REPLACE_WITH_BOOKING_REPOSITORY_URL) · [Live API](REPLACE_WITH_BOOKING_API_URL) |
-| **Notification Service** | Backend notification service designed for reliable message processing, retry mechanisms, and execution logs. | Java, Spring Boot, PostgreSQL, Docker | [Repository](REPLACE_WITH_NOTIFICATION_REPOSITORY_URL) · [Live API](REPLACE_WITH_NOTIFICATION_API_URL) |
+| :--- | :--- | :--- | :--- |
+| **Inventory API**<br /><sub>In development</sub> | Stock control that never double-books the same item. | Java · Spring Boot · PostgreSQL · Docker | [Repository](REPLACE_WITH_INVENTORY_REPOSITORY_URL)<br />[Live API](REPLACE_WITH_INVENTORY_API_URL) |
+| **Appointment Booking API**<br /><sub>In development</sub> | Lists available time slots and prevents double-booking of the same slot. | Java · Spring Boot · PostgreSQL · Docker | [Repository](REPLACE_WITH_BOOKING_REPOSITORY_URL)<br />[Live API](REPLACE_WITH_BOOKING_API_URL) |
+| **Notification Service**<br /><sub>In development</sub> | Reliable notification delivery with automatic retries and a log of every attempt. | Java · Spring Boot · PostgreSQL · Docker | [Repository](REPLACE_WITH_NOTIFICATION_REPOSITORY_URL)<br />[Live API](REPLACE_WITH_NOTIFICATION_API_URL) |
 
-> These projects are currently under development. Repository and deployment links will be updated as each project becomes available.
+<br />
 
----
-
-## GitHub Statistics
+## Activity
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=devdelima&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="Daniel's GitHub statistics" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devdelima&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Most used programming languages" />
-
-<br />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=devdelima&theme=dark&hide_border=true" alt="GitHub contribution streak" />
-
-<br />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=devdelima&bg_color=0d1117&color=F7F5F0&line=E76F00&point=E76F00&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-
-<br />
-
-<img src="https://github-profile-trophy.vercel.app/?username=devdelima&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" alt="GitHub profile trophies" />
+<img src="https://streak-stats.demolab.com?user=devdelima&hide_border=true&border_radius=6&background=0D1117&stroke=30363D&ring=E76F00&fire=E76F00&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=E76F00&sideLabels=8B949E&dates=6E7681" alt="GitHub contribution streak for devdelima" />
 
 </div>
 
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/devdelima/devdelima/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
-
-</div>
-
----
+<br />
 
 ## Contact
 
 <div align="center">
 
-I'm open to opportunities, professional connections, and conversations about backend development and software engineering.
-
-<br />
-
-<a href="REPLACE_WITH_VERIFIED_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://www.instagram.com/dev_delima/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-
-<a href="https://devdelima.pages.dev">
-  <img src="https://img.shields.io/badge/Portfolio-E76F00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
+<a href="REPLACE_WITH_VERIFIED_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0U3NkYwMCIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8+PC9zdmc+" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/dev_delima/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=E76F00" alt="Instagram" /></a>
+<a href="https://devdelima.pages.dev"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=cloudflarepages&logoColor=E76F00" alt="Portfolio" /></a>
 
 <br />
 <br />
 
-**Location:** Limeira, São Paulo, Brazil
-
-**Education:** Analysis and Systems Development — UNICAMP
-
-**Career Focus:** Junior Backend Java Developer
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=footer" width="100%" alt="Footer banner" />
+<sub>Daniel de Lima · Java & Spring Boot Backend Developer · ADS · UNICAMP</sub>
 
 </div>
